@@ -15,6 +15,7 @@ Released as CC0 1.0 (no conditions), checked on the source pages in January 2027
     Storm Arwen 2022                                   wind
     CC0 Nature, Rain & Water Ambiences, by AustralWaves rain, forest, sea, fire
   ambientcg.com                                        ground and wall surfaces, skies
+                                                       (in the Android app also larger, in assets-hd/)
   MakeHuman base mesh                                  character body shape
 
 Other licences
