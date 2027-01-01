@@ -12,6 +12,7 @@ A free first-person military campaign for Android and the browser.
 - Guards who listen, look and plan together, and walls, doors and glass that break
 - 10 separate operations
 - Team play for up to five on one Wi-Fi, with AI teammates in the empty places
+- Player versus player on one Wi-Fi, two teams of up to ten, with AI soldiers in the empty places
 - A map editor for your own maps, with a code to share them, and a practice ground with a tank, a helicopter and a boat
 - Touch controls you can move and resize, or keyboard and mouse
 - No account, no ads, nothing to pay. Progress stays on your device
@@ -27,6 +28,15 @@ Needs Android 7 or newer with an up-to-date Android System WebView or Chrome. Th
 ## Play in the browser
 
 Open the link in Chrome on a phone, or in Chrome or Edge on a computer. The game downloads about 49 MB once and keeps it on your device. Progress in the browser and in the app is separate. Settings, Save data gives a code that moves it from one to the other.
+
+## Play against others
+
+Everybody needs the same version of the game and the same Wi-Fi. There are two ways:
+
+- **Invite codes, no computer needed.** One player chooses Host with codes and sends each friend a code, for example in a chat.
+- **A PC as the meeting point, easier for big matches.** Download the [computer version](https://destro0007.github.io/operation-shadow-strike/shadow-strike-pc.zip) (29 MB), unpack it and start `run/start-windows.bat`. Other devices open the address it shows in Chrome. In the Android app, type that address on the player versus player screen.
+
+Player versus player is new in 2.8 and has been tested with simulated players only, not yet with real phones on a real Wi-Fi.
 
 ## Good to know
 
