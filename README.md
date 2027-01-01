@@ -2,7 +2,7 @@
 
 A free first-person military campaign for Android and the browser.
 
-**[Download for Android (APK, 68 MB)](https://destro0007.github.io/operation-shadow-strike/shadow-strike.apk)**  ·  **[Play in the browser](https://destro0007.github.io/operation-shadow-strike/)**
+**[Download for Android (APK, 71 MB)](https://destro0007.github.io/operation-shadow-strike/shadow-strike.apk)**  ·  **[Play in the browser](https://destro0007.github.io/operation-shadow-strike/)**
 
 **[Watch mission 1 on YouTube](https://www.youtube.com/watch?v=DPomvcet9X8)**
 
@@ -10,6 +10,7 @@ A free first-person military campaign for Android and the browser.
 
 - 15 story missions of a planned 99, with decisions that come back later
 - Guards who listen, look and plan together, and walls, doors and glass that break
+- Riflemen, scouts, camouflaged marksmen and special forces with night vision, who move with recorded human motion
 - 10 separate operations
 - Ten guns, from a pistol to a grenade launcher, and a knife
 - Team play for up to five on one Wi-Fi, with AI teammates in the empty places
@@ -28,14 +29,14 @@ Needs Android 7 or newer with an up-to-date Android System WebView or Chrome. Th
 
 ## Play in the browser
 
-Open the link in Chrome on a phone, or in Chrome or Edge on a computer. The game downloads about 49 MB once and keeps it on your device. Progress in the browser and in the app is separate. Settings, Save data gives a code that moves it from one to the other.
+Open the link in Chrome on a phone, or in Chrome or Edge on a computer. The game downloads about 57 MB once and keeps it on your device. Progress in the browser and in the app is separate. Settings, Save data gives a code that moves it from one to the other.
 
 ## Play against others
 
-Everybody needs the same version of the game and the same Wi-Fi. There are two ways:
+Everybody needs the same version of the game (3.0 cannot join older ones) and the same Wi-Fi. There are two ways:
 
 - **Invite codes, no computer needed.** One player chooses Host with codes and sends each friend a code, for example in a chat.
-- **A PC as the meeting point, easier for big matches.** Download the [computer version](https://destro0007.github.io/operation-shadow-strike/shadow-strike-pc.zip) (30 MB), unpack it and start `run/start-windows.bat`. Other devices open the address it shows in Chrome. In the Android app, type that address on the player versus player screen.
+- **A PC as the meeting point, easier for big matches.** Download the [computer version](https://destro0007.github.io/operation-shadow-strike/shadow-strike-pc.zip) (33 MB), unpack it and start `run/start-windows.bat`. Other devices open the address it shows in Chrome. In the Android app, type that address on the player versus player screen.
 
 Player versus player is new in 2.8 and has been tested with simulated players only, not yet with real phones on a real Wi-Fi.
 

@@ -16,9 +16,14 @@ Released as CC0 1.0 (no conditions), checked on the source pages in January 2027
     CC0 Nature, Rain & Water Ambiences, by AustralWaves rain, forest, sea, fire
   ambientcg.com                                        ground and wall surfaces, skies
                                                        (in the Android app also larger, in assets-hd/)
-  MakeHuman base mesh                                  character body shape
+  MakeHuman base mesh                                  character body shape (clothing and gear were made for this game)
 
 Other licences
+  Body movement while standing, walking and running, and one fall (data/animations/motion.json):
+    The data used in this project was obtained from mocap.cs.cmu.edu.
+    The database was created with funding from NSF EIA-0196217.
+    BVH conversion by B. Hahne. Free for all uses, also inside products that are sold,
+    but the data itself may not be resold, even in converted form.
   three.js, MIT License                                licences/three.js.txt
   Saira typeface, SIL Open Font License 1.1            licences/Saira-OFL.txt
   Voices: synthetic speech made with the Kokoro model (Apache License 2.0). The model itself is not included.
