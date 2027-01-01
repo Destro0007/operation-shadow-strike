@@ -9,6 +9,7 @@ A free first-person military campaign for Android and the browser.
 - 15 story missions of a planned 99, with decisions that come back later
 - 10 separate operations
 - Team play for up to five on one Wi-Fi, with AI teammates in the empty places
+- A map editor for your own maps, with a code to share them
 - Touch controls you can move and resize, or keyboard and mouse
 - No account, no ads, nothing to pay. Progress stays on your device
 
