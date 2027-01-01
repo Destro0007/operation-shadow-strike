@@ -2,14 +2,14 @@
 
 A free first-person military campaign for Android and the browser.
 
-**[Download for Android (APK, 28 MB)](https://destro0007.github.io/operation-shadow-strike/shadow-strike.apk)**  ·  **[Play in the browser](https://destro0007.github.io/operation-shadow-strike/)**
+**[Download for Android (APK, 29 MB)](https://destro0007.github.io/operation-shadow-strike/shadow-strike.apk)**  ·  **[Play in the browser](https://destro0007.github.io/operation-shadow-strike/)**
 
 ![Mission 1: a forest path by moonlight, the guarded station, and its yard at night](pictures.jpg)
 
 - 15 story missions of a planned 99, with decisions that come back later
 - 10 separate operations
 - Team play for up to five on one Wi-Fi, with AI teammates in the empty places
-- A map editor for your own maps, with a code to share them
+- A map editor for your own maps, with a code to share them, and a practice ground with a tank, a helicopter and a boat
 - Touch controls you can move and resize, or keyboard and mouse
 - No account, no ads, nothing to pay. Progress stays on your device
 
@@ -23,7 +23,7 @@ Needs Android 7 or newer with an up-to-date Android System WebView or Chrome. Th
 
 ## Play in the browser
 
-Open the link in Chrome on a phone, or in Chrome or Edge on a computer. The game downloads about 46 MB once and keeps it on your device. Progress in the browser and in the app is separate. Settings, Save data gives a code that moves it from one to the other.
+Open the link in Chrome on a phone, or in Chrome or Edge on a computer. The game downloads about 49 MB once and keeps it on your device. Progress in the browser and in the app is separate. Settings, Save data gives a code that moves it from one to the other.
 
 ## Good to know
 
