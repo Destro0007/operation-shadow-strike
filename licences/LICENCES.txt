@@ -1,0 +1,23 @@
+Operation Shadow Strike: third-party material
+
+Everything not listed here (story, missions, code, levels, weapons, vehicles, uniforms, music, interface) was made for this game.
+
+Released as CC0 1.0 (no conditions), checked on the source pages in January 2027
+  opengameart.org
+    The Free Firearm Sound Library                     gun shots
+    Gun reload sounds; Gun Reload Sound Effects; Handgun Reload Sound Effect;
+    Shotgun Reload Sound Effects; Equipment Clicks III  reloads and handling
+    Fantozzi's Footsteps (Grass/Sand & Stone)          footsteps
+    42 Snow and Gravel Footsteps, by corsica_s         footsteps
+    Footsteps Leather, Cloth, Armor (offered as CC0 or OGA-BY 3.0, used as CC0)
+    100 CC0 SFX                                        metal, wood, doors
+    Chunky Explosion; Muffled Distant Explosion, by NenadSimic; Explosion somewhere far
+    Storm Arwen 2022                                   wind
+    CC0 Nature, Rain & Water Ambiences, by AustralWaves rain, forest, sea, fire
+  ambientcg.com                                        ground and wall surfaces, skies
+  MakeHuman base mesh                                  character body shape
+
+Other licences
+  three.js, MIT License                                licences/three.js.txt
+  Saira typeface, SIL Open Font License 1.1            licences/Saira-OFL.txt
+  Voices: synthetic speech made with the Kokoro model (Apache License 2.0). The model itself is not included.

@@ -1,0 +1,35 @@
+# Operation Shadow Strike
+
+A free first-person military campaign for Android and the browser.
+
+**[Download for Android (APK, 28 MB)](https://github.com/Destro0007/operation-shadow-strike/releases/latest/download/shadow-strike.apk)**  ·  **[Play in the browser](https://destro0007.github.io/operation-shadow-strike/)**
+
+![Mission 1: a forest path by moonlight, the guarded station, and its yard at night](pictures.jpg)
+
+- 15 story missions of a planned 99, with decisions that come back later
+- 10 separate operations
+- Team play for up to five on one Wi-Fi, with AI teammates in the empty places
+- Touch controls you can move and resize, or keyboard and mouse
+- No account, no ads, nothing to pay. Progress stays on your device
+
+## Install on Android
+
+1. Open the download link above on your phone and open the file when it is finished.
+2. Android asks once whether your browser may install apps. Allow it, go back, and tap Install.
+3. Play Protect may say that it does not know this app, because it does not come from the Play Store. Choose to install anyway if you want to play.
+
+Needs Android 7 or newer with an up-to-date Android System WebView or Chrome. The app holds the whole game and works without internet. Updates install over the old version and keep your progress.
+
+## Play in the browser
+
+Open the link in Chrome on a phone, or in Chrome or Edge on a computer. The game downloads about 46 MB once and keeps it on your device. Progress in the browser and in the app is separate. Settings, Save data gives a code that moves it from one to the other.
+
+## Good to know
+
+This is an early version. It has been tested in emulated phones and desktop browsers, not on many real phones yet. If it runs slowly, choose Settings, Graphics, Low.
+
+The game depicts military combat and has an adjustable blood setting.
+
+## Licences
+
+Third-party material is listed in [licences/LICENCES.txt](licences/LICENCES.txt).
