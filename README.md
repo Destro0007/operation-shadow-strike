@@ -7,6 +7,7 @@ A free first-person military campaign for Android and the browser.
 ![Mission 1: a forest path by moonlight, the guarded station, and its yard at night](pictures.jpg)
 
 - 15 story missions of a planned 99, with decisions that come back later
+- Guards who listen, look and plan together, and walls, doors and glass that break
 - 10 separate operations
 - Team play for up to five on one Wi-Fi, with AI teammates in the empty places
 - A map editor for your own maps, with a code to share them, and a practice ground with a tank, a helicopter and a boat
@@ -27,7 +28,7 @@ Open the link in Chrome on a phone, or in Chrome or Edge on a computer. The game
 
 ## Good to know
 
-This is an early version. It has been tested in emulated phones and desktop browsers, not on many real phones yet. If it runs slowly, choose Settings, Graphics, Low.
+This is an early version. It is tested mostly in emulation, and on only a few real phones. If it runs slowly, choose Settings, Graphics, Low.
 
 The game depicts military combat and has an adjustable blood setting.
 
