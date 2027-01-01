@@ -28,7 +28,7 @@ Open the link in Chrome on a phone, or in Chrome or Edge on a computer. The game
 
 ## Good to know
 
-This is an early version. It is tested mostly in emulation, and on only a few real phones. If it runs slowly, choose Settings, Graphics, Low.
+This is an early version. It is tested mostly in emulation and has run on only one real phone so far. If it runs slowly, choose Settings, Graphics, Low.
 
 The game depicts military combat and has an adjustable blood setting.
 
