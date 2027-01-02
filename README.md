@@ -19,6 +19,8 @@ A free first-person military campaign for Android and the browser.
 - Player versus player on one Wi-Fi, two teams of up to ten, with AI soldiers in the empty places
 - A map editor for your own maps, with a code to share them, and a practice ground with a tank, a helicopter and a boat
 - Touch controls you can move and resize, or keyboard and mouse
+- Optional automatic fire, and optional aiming by tilting the phone (new in 5.2, not yet tried on a real phone)
+- A large map in the pause menu, and orders to a single teammate
 - No account, no ads, nothing to pay. Progress stays on your device
 
 ## Install on Android
