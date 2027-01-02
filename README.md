@@ -2,13 +2,13 @@
 
 A free first-person military campaign for Android and the browser.
 
-**[Download for Android (APK, 80 MB)](https://destro0007.github.io/operation-shadow-strike/shadow-strike.apk)**  ·  **[Play in the browser](https://destro0007.github.io/operation-shadow-strike/)**
+**[Download for Android (APK, 83 MB)](https://destro0007.github.io/operation-shadow-strike/shadow-strike.apk)**  ·  **[Play in the browser](https://destro0007.github.io/operation-shadow-strike/)**
 
 **[Watch mission 1 on YouTube](https://www.youtube.com/watch?v=DPomvcet9X8)**
 
 ![Mission 1: a forest path by moonlight, the guarded station, and its yard at night](pictures.jpg)
 
-- 55 story missions of a planned 99, with decisions that come back later
+- 66 story missions of a planned 99, with decisions that come back later
 - Guards who listen, look and plan together, and walls, doors and glass that break
 - Riflemen, scouts, camouflaged marksmen and special forces with night vision, who move with recorded human motion
 - 10 separate operations
@@ -29,7 +29,7 @@ Needs Android 7 or newer with an up-to-date Android System WebView or Chrome. Th
 
 ## Play in the browser
 
-Open the link in Chrome on a phone, or in Chrome or Edge on a computer. The game downloads about 68 MB once and keeps it on your device. Progress in the browser and in the app is separate. Settings, Save data gives a code that moves it from one to the other.
+Open the link in Chrome on a phone, or in Chrome or Edge on a computer. The game downloads about 73 MB once and keeps it on your device. Progress in the browser and in the app is separate. Settings, Save data gives a code that moves it from one to the other.
 
 ## Play with friends
 
@@ -39,7 +39,7 @@ Everybody needs to be on the same Wi-Fi, or on one phone's hotspot. Nothing goes
 2. Others with the app see the game in a list and tap **Join**. Everybody with the app needs the same version.
 3. On a laptop or in any browser, open the game, choose the same screen and type the **6-digit code** from the host's phone.
 
-Without an Android phone, a computer can host: download the [computer version](https://destro0007.github.io/operation-shadow-strike/shadow-strike-pc.zip) (41 MB), unpack it and start `run/start-windows.bat`.
+Without an Android phone, a computer can host: download the [computer version](https://destro0007.github.io/operation-shadow-strike/shadow-strike-pc.zip) (45 MB), unpack it and start `run/start-windows.bat`.
 
 This way of connecting is new in 3.7. It has been tested with simulated phones and laptops on one computer, not yet with real phones on a real Wi-Fi.
 
