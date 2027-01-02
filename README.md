@@ -4,7 +4,9 @@ A free first-person military campaign for Android and the browser.
 
 **[Download for Android (APK, 83 MB)](https://destro0007.github.io/operation-shadow-strike/shadow-strike.apk)**  ·  **[Play in the browser](https://destro0007.github.io/operation-shadow-strike/)**
 
-**[Watch mission 1 on YouTube](https://www.youtube.com/watch?v=DPomvcet9X8)**
+**[Watch the trailer](https://www.youtube.com/watch?v=CX1sFuNWc5c)**  ·  **[Watch mission 1](https://www.youtube.com/watch?v=DPomvcet9X8)**
+
+[![Trailer on YouTube](trailer.jpg)](https://www.youtube.com/watch?v=CX1sFuNWc5c)
 
 ![Mission 1: a forest path by moonlight, the guarded station, and its yard at night](pictures.jpg)
 
