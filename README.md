@@ -31,14 +31,17 @@ Needs Android 7 or newer with an up-to-date Android System WebView or Chrome. Th
 
 Open the link in Chrome on a phone, or in Chrome or Edge on a computer. The game downloads about 64 MB once and keeps it on your device. Progress in the browser and in the app is separate. Settings, Save data gives a code that moves it from one to the other.
 
-## Play against others
+## Play with friends
 
-Everybody needs the same version of the game (3.6 cannot join older ones) and the same Wi-Fi. There are two ways:
+Everybody needs to be on the same Wi-Fi, or on one phone's hotspot. Nothing goes over the internet and there is no account.
 
-- **Invite codes, no computer needed.** One player chooses Host with codes and sends each friend a code, for example in a chat.
-- **A PC as the meeting point, easier for big matches.** Download the [computer version](https://destro0007.github.io/operation-shadow-strike/shadow-strike-pc.zip) (38 MB), unpack it and start `run/start-windows.bat`. Other devices open the address it shows in Chrome. In the Android app, type that address on the player versus player screen.
+1. One player opens Team play or Player vs player in the Android app and taps **Host a game**.
+2. Others with the app see the game in a list and tap **Join**. Everybody with the app needs the same version.
+3. On a laptop or in any browser, open the game, choose the same screen and type the **6-digit code** from the host's phone.
 
-Player versus player is new in 2.8 and has been tested with simulated players only, not yet with real phones on a real Wi-Fi.
+Without an Android phone, a computer can host: download the [computer version](https://destro0007.github.io/operation-shadow-strike/shadow-strike-pc.zip) (38 MB), unpack it and start `run/start-windows.bat`.
+
+This way of connecting is new in 3.7. It has been tested with simulated phones and laptops on one computer, not yet with real phones on a real Wi-Fi.
 
 ## Good to know
 
